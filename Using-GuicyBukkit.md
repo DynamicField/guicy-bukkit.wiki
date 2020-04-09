@@ -18,6 +18,6 @@ repositories {
 }
 
 dependencies {
-    compile 'com.github.jeuxjeux20:guicy-bukkit:1.1.3'
+    implementation 'com.github.jeuxjeux20:guicy-bukkit:1.1.3'
 }
 ```
