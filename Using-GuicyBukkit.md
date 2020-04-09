@@ -13,7 +13,11 @@ To use GuicyBukkit, just add a dependency to GuicyBukkit:
 **Gradle**
 
 ```groovy
+repositories {
+    mavenCentral()
+}
+
 dependencies {
-    implementation 'com.github.jeuxjeux20:guicy-bukkit:1.1.3'
+    compile 'com.github.jeuxjeux20:guicy-bukkit:1.1.3'
 }
 ```
