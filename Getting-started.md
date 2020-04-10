@@ -37,7 +37,6 @@ When using plain old Guice, the most common way to create a module was to inheri
      protected void configureCommands(Multibinder<CommandConfigurator> binder) {
          binder.addBinding().to(HelloCommand.class);
      }
-     
  }
 ```
 
