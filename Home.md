@@ -2,4 +2,4 @@ GuicyBukkit is a simple library to use Guice with Bukkit plugins. It provides fe
 
 * [[Using GuicyBukkit]]
 * [[Getting started]]
-
+* [[Sample]]
