@@ -91,6 +91,17 @@ We first create an injector, with a `MyNicePluginModule` using the instance of t
 Then, `PluginDependencies.fromInjector` will grab an instance of `PluginDependencies` from the `ìnjector`.
 Once that is done, we finally register all the listeners and commands using `registerAll`.
 
+### Shading your plugin to include the library
+To properly use GuicyBukkit, you need to "shade" your plugin that will be allowing you to create a jar with all of its dependencies within. 
+
+##### If you are using Maven :
+https://maven.apache.org/plugins/maven-shade-plugin/
+
+##### If you are using Gradle :
+https://imperceptiblethoughts.com/shadow/introduction/
+
+*Note: Don't forget to relocate* 
+
 ## That's it!
 
 That's pretty much all GuicyBukkit is about. If you need some help, create an issue on the repository, or post a thread on spigot/bukkit forums.
